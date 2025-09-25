@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mon's Page</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!--Navbar-->
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNavbar">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#home">Mon's Page</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <div class="navbar-nav ms-auto">
+            <a class="nav-link" href="#home">Home</a>
+            <a class="nav-link" href="#personal">About Me</a>
+            <a class="nav-link" href="#education">Education</a>
+            <a class="nav-link" href="#projects">Projects</a>
+            <a class="nav-link" href="#contact">Contact</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!--Home page-->
+    <section id="home">
+      <!-- Fondo dinámico -->
+      <div class="tech-background" id="dynamicBackground"></div>
+      <div class="home-content">
+        <h1>Mon's Page</h1>
+      </div>
+      <div class="home-buttons">
+        <a href="#personal" class="btn btn-light">About Me</a>
+        <a href="#education" class="btn btn-light">Education</a>
+        <a href="#projects" class="btn btn-light">My Projects</a>
+        <a href="#contact" class="btn btn-light">Contact</a>
+      </div>
+    </section>
+
+    <!--Personal page-->
+    <section id="personal">
+      <h2>About Me</h2>
+      <div class="container text-center" id="layout">
+        <div class="row">
+          <div class="col-md-6">
+            <img
+              src="media/mon.jpg"
+              alt="Mon"
+              class="img-fluid rounded-circle border border-black border-2"
+              style="max-width: 360px; height: auto"
+            />
+          </div>
+          <div class="col-md-6">
+            <!--Who am I-->
+            <div class="toggle-container">
+              <button
+                class="btn btn-light toggle-btn d-flex justify-content-between align-items-center"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#toggle1"
+                aria-expanded="false"
+                aria-controls="toggle1"
+              >
+                <span>Who am I</span>
+                <span class="toggle-icon">▼</span>
+              </button>
+              <div class="collapse" id="toggle1">
+                <div class="card card-body">
+                  <p>
+                    I am Monica Velasco Soto, I am 19 years old, and I am a
+                    software development student at the Technological University
+                    of Calvillo.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!--Things I like-->
+            <div class="toggle-container">
+              <button
+                class="btn btn-light toggle-btn d-flex justify-content-between align-items-center"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#toggle2"
+                aria-expanded="false"
+                aria-controls="toggle2"
+              >
+                <span>Things I like</span>
+                <span class="toggle-icon">▼</span>
+              </button>
+              <div class="collapse" id="toggle2">
+                <div class="card card-body">
+                  <ul id="list">
+                    <li>Coding</li>
+                    <li>Pink</li>
+                    <li>Cats</li>
+                    <li>
+                      Books (Percy Jackson's saga, Better off friends, etc)
+                    </li>
+                    <li>
+                      Music (Gracie Abrams, Sabrina Carpenter, The
+                      Neighbourhood, etc)
+                    </li>
+                    <li>Minecraft and cozy games</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!--Hobbies-->
+            <div class="toggle-container">
+              <button
+                class="btn btn-light toggle-btn d-flex justify-content-between align-items-center"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#toggle3"
+                aria-expanded="false"
+                aria-controls="toggle3"
+              >
+                <span>Hobbies</span>
+                <span class="toggle-icon">▼</span>
+              </button>
+              <div class="collapse" id="toggle3">
+                <div class="card card-body">
+                  <ul id="list">
+                    <li>Binge-watching series</li>
+                    <li>Cross-stitch</li>
+                    <li>Reading</li>
+                    <li>Puzzles and block assembly</li>
+                    <li>Gym</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!--Who I want to be-->
+            <div class="toggle-container">
+              <button
+                class="btn btn-light toggle-btn d-flex justify-content-between align-items-center"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#toggle4"
+                aria-expanded="false"
+                aria-controls="toggle4"
+              >
+                <span>Who I want to be</span>
+                <span class="toggle-icon">▼</span>
+              </button>
+              <div class="collapse" id="toggle4">
+                <div class="card card-body">
+                  <p>
+                    I aspire to become a skilled full-stack developer and work
+                    for big companies like Google, Pinterest, or Microsoft. I
+                    want to travel and also want to have a cozy home with my
+                    future family and pets.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--Education-->
+    <section id="education">
+      <h2>Education</h2>
+      <div class="container" id="layout">
+        <div class="row gy-3">
+          <!--Academic-->
+          <div class="col-12 col-md-4">
+            <div class="edu-container">
+              <h4>Academic</h4>
+              <ul id="list">
+                <li>I studied office automation at CBTA 61 from 2021 to 2024.</li>
+                <li>
+                  I am currently studying software development at the
+                  Technological University of Calvillo since 2024.
+              </ul>
+            </div>
+          </div>
+          <!--Courses-->
+          <div class="col-12 col-md-4">
+            <div class="edu-container">
+              <h4>Courses</h4>
+              <ul id="list>">
+                <li>Rapid developer - Mendix</li>
+                <li>Gestión de proyectos y agile - Santander Open Academy</li>
+                <li>Introducción a IOT - Cisco Academy</li>
+                <li>Python - Huawei ICT Academy</li>
+              </ul>
+            </div>
+          </div>
+          <!--Languages-->
+          <div class="col-12 col-md-4">
+            <div class="edu-container">
+              <h4>Languages</h4>
+              <ul id="list">
+                <li>Spanish - Native</li>
+                <li>English - B1 (Intermediate)</li>
+            </div>
+          </div>
+          <!--Soft Skills-->
+          <div class="col-12 col-md-6">
+            <div class="edu-container">
+              <h4>Soft Skills</h4>
+              <ul id="list">
+                <li>Teamwork</li>
+                <li>Adaptability</li>
+                <li>Problem-solving</li>
+                <li>Leadership</li>
+            </div>
+          </div>
+          <!--Programming Skills-->
+          <div class="col-12 col-md-6">
+            <div class="edu-container">
+              <h4>Programming Skills</h4>
+              <ul id="list">
+                <li>HTML/CSS</li>
+                <li>JavaScript</li>
+                <li>Python</li>
+                <li>Java</li>
+                <li>SQL</li>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--Project page-->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="container" style="padding: 5%">
+        <div class="row">
+          <!-- Card 1 -->
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+            <div class="card">
+              <img src="/media/basic.png" class="card-img-top" alt="lo básico de html" id="imgCards">
+              <div class="card-body">
+                <h5 class="card-title">Básico de HTML</h5>
+                <p class="card-text">
+                  Práctica de títulos, párrafos, listas e imágenes en HTML.
+                </p>
+                <a href="https://github.com/monvel05/practicasWeb/blob/main/practica1.html" class="btn" id="btnCards" target="_blank">Ver detalles</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+            <div class="card">
+              <img src="/media/grid.png" class="card-img-top" alt="layout" id="imgCards">
+              <div class="card-body">
+                <h5 class="card-title">Grid layout</h5>
+                <p class="card-text">
+                  Jugamos con cols y rows para crear diferentes layouts.
+                </p>
+                <a href="https://github.com/monvel05/practicasWeb/blob/main/practica3.html" class="btn" id="btnCards" target="_blank">Ver detalles</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+            <div class="card">
+              <img src="/media/cards.png" class="card-img-top" alt="cards" id="imgCards">
+              <div class="card-body">
+                <h5 class="card-title"Cards</h5>
+                <p class="card-text">
+                  Utilizamos cards de Bootstrap para mostrar mejorar la visibilidad de la página.
+                </p>
+                <a href="https://github.com/monvel05/practicasWeb/blob/main/practica4.html" class="btn" id="btnCards" target="_blank">Ver detalles</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+            <div class="card">
+              <img src="/media/anclas.png" class="card-img-top" alt="anchors" id="imgCards">
+              <div class="card-body">
+                <h5 class="card-title">Anclas</h5>
+                <p class="card-text">
+                  Práctica de anclas para navegar entre secciones de la página y otras páginas.
+                </p>
+                <a href="https://github.com/monvel05/practicasWeb/blob/main/perritos.html" class="btn" id="btnCards" target="_blank">Ver detalles</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="container" id="layout">
+        <div class="row">
+          <div class="col">
+            <img src="media/luna.jpg" alt="michi" class="img-fluid" style="height:420px" />
+          </div>
+          <div class="contact-info col">
+            <h4>Get in touch</h4>
+            <p>
+              If you want to contact me, you can reach me through the following
+              platforms:
+            </p>
+            <ul id="list">
+              <li><a href="mailto:monica.velasco.6121@gmail.com">Email: monica.velasco.6121@gmail.com</a></li>
+              <li><a href="https://www.instagram.com/mon_vel05/" target="_blank">Instagram: mon_vel05</a></li>
+              <li><a href="https://github.com/monvel05" target="_blank">GitHub: monvel05</a></li>
+              <li><a href="https://linkedin.com/in/monica-velasco-b9340226a" target="_blank">LinkedIn: Monica Velasco</a></li>
+            
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--Script page-->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="animaciones.js"></script>
+  </body>
+</html>
